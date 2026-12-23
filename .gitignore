@@ -1,0 +1,29 @@
+# Never commit credentials, private recordings, checkpoints or caches
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+*.edf
+*.bdf
+*.fif
+*.mat
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.csv
+*.log
+Training set/
+Single subject test set/
+eegbci_data/
+mne_data/
+S001/
+reports/
+plots/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
